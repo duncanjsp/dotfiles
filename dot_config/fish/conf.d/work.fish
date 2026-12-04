@@ -9,5 +9,3 @@ status is-interactive; or return
 
 abbr -a yarn op run --account agilebits --no-masking -- yarn
 abbr -a cdb5 cd $GOPATH/src/go.1password.io/b5
-
-command -q direnv; and direnv hook fish | source

@@ -38,3 +38,5 @@ set -gx EDITOR nvim
 set -gx SHELL (command -s fish)
 
 command -q mise; and mise activate fish | source
+
+status is-interactive; and command -q direnv; and direnv hook fish | source
