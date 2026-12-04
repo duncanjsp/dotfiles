@@ -26,6 +26,7 @@ return {
       yaml = { "prettier" },
       lua = { "stylua" },
       go = { "gofmt" },
+      gleam = { "gleam" },
       sh = { "shfmt" },
       bash = { "shfmt" },
       ["_"] = { "trim_whitespace" },

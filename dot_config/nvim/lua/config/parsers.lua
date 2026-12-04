@@ -19,4 +19,5 @@ return {
   "jsdoc",
   "html",
   "css",
+  "gleam",
 }
